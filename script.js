@@ -1,41 +1,40 @@
-// ======================================
+/// ======================================
 // 1. ตั้งค่ารูปภาพ
 // ======================================
 
 const ASSETS = {
-  intro: "assets/intro.gif",
+  intro: "intro.gif",
 
   scenes: {
-    "1.1": "assets/1.1.gif",
-    "1.2": "assets/1.2.gif",
-    "1.3": "assets/1.3.gif",
-    "2.1": "assets/2.1.gif",
-    "2.2": "assets/2.2.gif",
-    "2.3": "assets/2.3.gif",
-    "3.6": "assets/3.6.gif",
-    "4.1": "assets/4.1.gif",
-    "4.2": "assets/4.2.gif",
-    "5.1": "assets/5.1.gif",
-    "5.2": "assets/5.2.gif"
+    "1.1": "1.1.gif",
+    "1.2": "1.2.gif",
+    "1.3": "1.3.gif",
+    "2.1": "2.1.gif",
+    "2.2": "2.2.gif",
+    "2.3": "2.3.gif",
+    "3.6": "3.6.gif",
+    "4.1": "4.1.gif",
+    "4.2": "4.2.gif",
+    "5.1": "5.1.gif",
+    "5.2": "5.2.gif"
   },
 
   districts: {
-    AFX: "assets/YANAFX.gif",
-    DEN: "assets/YANDEN.gif",
-    DGA: "assets/YANDGA.gif",
-    DGD: "assets/YANDGD.gif",
-    IGD: "assets/YANIGD.gif"
+    AFX: "YANAFX.gif",
+    DEN: "YANDEN.gif",
+    DGA: "YANDGA.gif",
+    DGD: "YANDGD.gif",
+    IGD: "YANIGD.gif"
   },
 
   characters: {
-    AFX: "assets/result-AFX.png",
-    DEN: "assets/result-DEN.png",
-    DGA: "assets/result-DGA.png",
-    DGD: "assets/result-DGD.png",
-    IGD: "assets/result-IGD.png"
+    AFX: "result-AFX.png",
+    DEN: "result-DEN.png",
+    DGA: "result-DGA.png",
+    DGD: "result-DGD.png",
+    IGD: "result-IGD.png"
   }
 };
-
 
 // ======================================
 // 2. ข้อมูลสาขาและผลลัพธ์
